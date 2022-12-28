@@ -4,4 +4,4 @@ This page lists completed changes coming with the next version that are notable 
 This page lists changes to be included in the upcoming 1.2.0 release.
 
 ### Changes Completed
-* Modify implementation of `gem.String` to turn its grapheme cluster slice into a pointer-to-slice so we can retain the info in them in between `gem.String` operations for where it makes sense, instead of just destroying it every time.
+* Modify implementation of `gem.String` to turn its grapheme cluster slice into a pointer-to-slice so we can retain the info in them in between `gem.String` operations for where it makes sense, instead of just destroying it every time. This should make prior performance improvements actually visible. May want to add benchmark tests in the future.
