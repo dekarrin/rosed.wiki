@@ -8,3 +8,4 @@ This page lists changes to be included in the upcoming 1.2.0 release.
 * All code conforms to staticcheck and thus we avoid errors (also where we found the above error)
 * Example output for Options.WithX functions updated to show what was actually affected instead of the entire string (except in Options.String()'s case, as that one is explicitly designed to show the entire string output, but now only that one does it).
 * Refactored gem internal library so the filenames make more sense.
+* `gem.Reverse` came with the `Index` funcs
